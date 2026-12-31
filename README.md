@@ -6,7 +6,7 @@ downloads are in its own repository.
 
 | Name | What it does | Install |
 |---|---|---|
-| [tfii](https://github.com/TheScottBot/tfii), "The fuck is it?" | Finds the windows and browser tabs you already have open | Not yet: it comes with tfii's next release. Until then, [build it from its source](https://github.com/TheScottBot/tfii#installing-on-macos) |
+| [tfii](https://github.com/TheScottBot/tfii), "The fuck is it?" | Finds the windows and browser tabs you already have open | `brew install thescottbot/tap/tfii`, then `tfii-setup` |
 
 Report a problem in the repository of the app it is about. For tfii, that is
 [its issues](https://github.com/TheScottBot/tfii/issues), or
